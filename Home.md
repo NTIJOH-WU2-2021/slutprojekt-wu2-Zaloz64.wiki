@@ -9,6 +9,10 @@ Denna lektion jobbade jag på att få apit att fungera så att jag kan använda 
 ## lektion 3
 Idag jobbade jag med APIt samt sökningen på hemsidan så att användaren ska kunna kolla på olika hundar. Användaren kan välja bland flera olika alternativ på sidan för att sortera vilka hundar dem vill se. Det finns utefter orning (random, stigande ordning eller fallande ordning), hundras och typ av bild (animerad, statisk eller båda). Användaren kan även bläddra mellan flera sidor. Det jag gjorde för att få datan från apit mer dynamiskt var att strängintepolera in de olika vilkoren som ordning, type och sida. Det som var svårt var att få alla hundraser att ittereras ut under select och kunna selecta en. Den tar endast den första även om jag väljer en annan. Det beror förmodligen på att jag hämtar datan när jag trycker på den och då hämtar den igen efter att jag har valt den. Det jag egentligen behöver göra är att hämta datan när sidan laddas in eller liknande men är inte hundra på hur man ska göra det i vue. Så detta blir uppdraget att göra nästa lektion eller hemma innan lektionen. 
 
+## lektion 4
+Sedan sist hade jag implementerar de olika crud funktionerna och skapat funktionaliteten till en pintrest för hundar. 
+
+Under denna lektion jobbade jag med att fixa två grejer. Den första var så att jag kunde lägga till bilder i ett tomt album. Det var en relativt lätt lösning till problemet då det är endast att kolla ifall pictures är undefined eller null och sedan skapa en ny item (key/value). Dock så hade jag tagit bort en variabel förra gången jag jobbade med projektet som jag behövde till detta så det tog ett tag att hitta men snabbt att åter implementera variabeln och dess funktion. Sedan gick jag vidare till att fixa så att man kan söka efter hundraser som man vill se. Detta blev lite komplicerat då apit fungerar så att man endast får informationen om hundrasen man söker efter och inte bilden. Dock får man med sig id:t för bilden så då var jag tvungen att gå igenom alla hundar som är just den hundrasen och göra en till get request för att få all information jag behöver. ... to be continued
 
 
 
